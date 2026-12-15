@@ -14,6 +14,8 @@ export interface SectionConfig {
   id: SectionId;
   label: string;
   enabled?: boolean;
+  /** Shown in local dev only; hidden on the deployed site. */
+  localOnly?: boolean;
   eyebrow?: string;
   title: string;
   subtitle?: string;

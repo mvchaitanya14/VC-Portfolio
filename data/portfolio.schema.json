@@ -67,6 +67,7 @@
           "id": { "enum": ["about", "experience", "skills", "projects", "architecture", "contact"] },
           "label": { "$ref": "#/definitions/nonEmpty" },
           "enabled": { "type": "boolean", "default": true },
+          "localOnly": { "type": "boolean", "default": false, "description": "Show only when running locally (npm run dev); left out of production builds." },
           "eyebrow": { "type": "string" },
           "title": { "$ref": "#/definitions/nonEmpty" },
           "subtitle": { "type": "string" }

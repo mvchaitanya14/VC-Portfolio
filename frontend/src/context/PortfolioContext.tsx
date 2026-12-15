@@ -12,6 +12,9 @@ interface PortfolioContextValue extends LoadResult {
   reload: () => void;
 }
 
+// Sections marked localOnly appear in the dev server only, never on the deployed site.
+const SHOW_LOCAL_ONLY = import.meta.env.DEV || import.meta.env.VITE_SHOW_LOCAL_ONLY === 'true';
+
 const Ctx = createContext<PortfolioContextValue | null>(null);
 
 export function usePortfolio() {
@@ -59,7 +62,7 @@ export function PortfolioProvider({ children, fallback }: Props) {
       data: state.data,
       source: state.source,
       version: state.version,
-      sections: state.data.sections.filter((s) => s.enabled !== false),
+      sections: state.data.sections.filter((s) => s.enabled !== false && (!s.localOnly || SHOW_LOCAL_ONLY)),
       reload,
     };
   }, [state, reload]);

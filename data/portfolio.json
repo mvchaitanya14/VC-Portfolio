@@ -18,7 +18,7 @@
     { "id": "experience", "label": "Experience", "enabled": true, "title": "Experience & Education", "subtitle": "Select a role to see what I worked on." },
     { "id": "skills", "label": "Skills", "enabled": true, "title": "Skills" },
     { "id": "projects", "label": "Projects", "enabled": true, "title": "Projects" },
-    { "id": "architecture", "label": "How it's built", "enabled": true, "title": "How This Site Is Built", "subtitle": "This portfolio is a small full-stack app. You can call its API below." },
+    { "id": "architecture", "label": "How it's built", "enabled": true, "localOnly": true, "title": "How This Site Is Built", "subtitle": "This portfolio is a small full-stack app. You can call its API below." },
     { "id": "contact", "label": "Contact", "enabled": true, "title": "Contact", "subtitle": "Have a role, a project or a question? Send me a message." }
   ],
   "profile": {
