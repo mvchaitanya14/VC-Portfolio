@@ -1,0 +1,12 @@
+.toasts { position: fixed; right: 1rem; bottom: 1rem; z-index: 200; display: flex; flex-direction: column; gap: .5rem; }
+.toast {
+  display: flex; align-items: center; gap: .6rem;
+  padding: .7rem 1rem; border-radius: 8px; max-width: min(380px, calc(100vw - 2rem));
+  background: var(--surface); border: 1px solid var(--border); color: var(--text); font-size: .9rem;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, .15);
+  animation: toast-in .2s ease-out;
+}
+.toast--success svg { color: var(--success); }
+.toast--error svg { color: var(--danger); }
+.toast--info svg { color: var(--accent); }
+@keyframes toast-in { from { opacity: 0; transform: translateY(8px); } }

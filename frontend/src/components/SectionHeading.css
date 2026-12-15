@@ -1,0 +1,4 @@
+.section-heading { margin-bottom: 2rem; max-width: 680px; }
+.section-heading__eyebrow { margin: 0 0 .4rem; font-size: .85rem; font-weight: 600; color: var(--accent-text); }
+.section-heading__title { margin: 0; font-size: clamp(1.6rem, 3.5vw, 2rem); letter-spacing: -.01em; }
+.section-heading__subtitle { margin: .5rem 0 0; color: var(--text-muted); }

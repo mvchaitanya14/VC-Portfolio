@@ -1,0 +1,15 @@
+.skills__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.skill-group { padding: 1.15rem; }
+.skill-group h3 { margin: 0 0 .85rem; font-size: 1rem; }
+.skill-group ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem; }
+.skill { display: inline-flex; align-items: center; gap: .4rem; padding: .3rem .6rem; border-radius: 6px; background: var(--surface-2); font-size: .86rem; color: var(--text-muted); }
+
+.skill-img { display: block; object-fit: contain; }
+[data-theme='dark'] .skill-img--invert { filter: invert(1) brightness(1.6); }
+.skill-monogram {
+  display: inline-grid; place-items: center; border-radius: 4px;
+  font-weight: 700; color: #fff; background: hsl(var(--hue) 45% 45%);
+}
+
+@media (max-width: 900px) { .skills__grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .skills__grid { grid-template-columns: 1fr; } }

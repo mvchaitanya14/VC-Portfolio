@@ -1,0 +1,354 @@
+{
+  "$schema": "./portfolio.schema.json",
+  "meta": {
+    "siteTitle": "Venkata Chaitanya Mandati — Full Stack Java Engineer",
+    "description": "Full Stack Java Engineer with 4 years of experience building cloud-native microservices and distributed systems using Spring Boot, Angular, React and AWS.",
+    "keywords": ["Full Stack Engineer", "Java", "Spring Boot", "React", "Angular", "NestJS", "AWS", "Microservices", "Portfolio"],
+    "siteUrl": "",
+    "locale": "en-US",
+    "ogImage": ""
+  },
+  "theme": {
+    "defaultMode": "dark",
+    "accent": "#7c5cff",
+    "accentSecondary": "#22d3ee"
+  },
+  "sections": [
+    { "id": "about", "label": "About", "enabled": true, "title": "About Me" },
+    { "id": "experience", "label": "Experience", "enabled": true, "title": "Experience & Education", "subtitle": "Select a role to see what I worked on." },
+    { "id": "skills", "label": "Skills", "enabled": true, "title": "Skills" },
+    { "id": "projects", "label": "Projects", "enabled": true, "title": "Projects" },
+    { "id": "architecture", "label": "How it's built", "enabled": true, "title": "How This Site Is Built", "subtitle": "This portfolio is a small full-stack app. You can call its API below." },
+    { "id": "contact", "label": "Contact", "enabled": true, "title": "Contact", "subtitle": "Have a role, a project or a question? Send me a message." }
+  ],
+  "profile": {
+    "name": "Venkata Chaitanya Mandati",
+    "shortName": "Chaitanya",
+    "initials": "VCM",
+    "headline": "Full Stack Java Engineer",
+    "tagline": "I build cloud-native microservices, event-driven pipelines and the interfaces people actually enjoy using.",
+    "location": "",
+    "avatar": "",
+    "email": "venkatachaitanya.mandati@gmail.com",
+    "phone": "484-697-0084",
+    "availability": { "open": true, "text": "Open to new opportunities" },
+    "socials": [
+      { "platform": "Email", "icon": "mail", "url": "mailto:venkatachaitanya.mandati@gmail.com" },
+      { "platform": "GitHub", "icon": "github", "url": "" }
+    ]
+  },
+  "resume": {
+    "file": "resume.pdf",
+    "downloadName": "VenkataChaitanyaM_Resume.pdf",
+    "label": "Resume",
+    "url": ""
+  },
+  "about": {
+    "paragraphs": [
+      "I'm a Full Stack Java Engineer with 4 years of experience building cloud-native microservices and distributed systems with Spring Boot, Angular, React and AWS.",
+      "Most recently I've been building HIPAA-regulated, event-driven pipelines in NestJS on AWS — SQS, Lambda, Cognito and S3 — where ordering, idempotency and \"send exactly once\" actually matter.",
+      "Before that I delivered end-to-end features on an enterprise cloud-migration platform serving global clients, served as Release Captain, and later taught Spring Boot and REST API design as a Graduate Teaching Assistant at Northeastern University."
+    ],
+    "highlights": [
+      { "icon": "server", "title": "Backend", "text": "Spring Boot, NestJS, event-driven microservices, RabbitMQ, Kafka, SQS, state machines." },
+      { "icon": "layout", "title": "Frontend", "text": "React, Angular, TypeScript — accessible, animated, responsive UIs." },
+      { "icon": "cloud", "title": "Cloud & DevOps", "text": "AWS, Docker, Kubernetes, GitHub Actions and Concourse CI/CD pipelines." },
+      { "icon": "shield", "title": "Quality", "text": "TDD with JUnit, Mockito and Cypress; 90%+ coverage on shipped features." }
+    ],
+    "stats": [
+      { "value": 4, "suffix": "+", "label": "Years of experience" },
+      { "value": 50, "suffix": "%", "label": "Faster CI pipelines" },
+      { "value": 500, "suffix": "+", "label": "Users on platforms I built" },
+      { "value": 90, "suffix": "%+", "label": "Test coverage via TDD" }
+    ]
+  },
+  "experience": [
+    {
+      "id": "sky-global",
+      "company": "Sky Global Solutions",
+      "location": "Dover, DE",
+      "url": "",
+      "logo": "",
+      "roles": [
+        {
+          "title": "Software Engineer",
+          "start": "2026-06",
+          "end": null,
+          "highlights": [
+            "Built an event-driven patient letter generation system in NestJS for a HIPAA-regulated pharma copay platform, automating 6 letter types through an AWS SQS → Playwright PDF → S3 pipeline with send-once rules that prevent duplicate mail.",
+            "Integrated asynchronous enrollment sync with two external healthcare systems, including an HL7 FHIR service, via SQS queues, and connected a print-and-mail vendor through an AWS Lambda callback.",
+            "Built a delivery-tracking integration using an AWS Lambda secured by Cognito machine-to-machine tokens, routing status updates through an SQS FIFO queue to keep each letter's updates in order and make vendor retries safe.",
+            "Collaborated across distributed engineering and product teams through remote agile ceremonies — standups, sprint planning and retrospectives — keeping alignment across time zones."
+          ],
+          "tech": ["NestJS", "TypeScript", "AWS SQS", "AWS Lambda", "Cognito", "S3", "Playwright", "HL7 FHIR"]
+        }
+      ]
+    },
+    {
+      "id": "community-dreams",
+      "company": "Community Dreams Foundation",
+      "location": "Sebring, FL",
+      "url": "",
+      "logo": "",
+      "roles": [
+        {
+          "title": "Software Developer",
+          "start": "2025-09",
+          "end": "2026-06",
+          "highlights": [
+            "Designed and built a membership management module in Java and Spring Boot with an Angular front end for a volunteer platform (500+ users), featuring real-time payment tracking, plan selection and referral link generation.",
+            "Modeled a payment-status state machine with a grace-period / late-fee flow, deriving member active status directly from payment state to prevent status drift, while diagnosing and fixing bugs across the shared codebase."
+          ],
+          "tech": ["Java", "Spring Boot", "Angular", "State Machines"]
+        }
+      ]
+    },
+    {
+      "id": "northeastern-ta",
+      "company": "Northeastern University",
+      "location": "Boston, MA",
+      "url": "",
+      "logo": "",
+      "roles": [
+        {
+          "title": "Graduate Teaching Assistant",
+          "start": "2025-01",
+          "end": "2025-05",
+          "highlights": [
+            "Led weekly lab sessions for 50+ students with hands-on instruction in Spring Boot, REST APIs, MVC architecture, Hibernate and database integration.",
+            "Conducted code reviews and one-on-one mentorship that improved student project delivery timelines and overall code quality across the cohort."
+          ],
+          "tech": ["Spring Boot", "REST APIs", "Hibernate", "MVC"]
+        }
+      ]
+    },
+    {
+      "id": "cognizant",
+      "company": "Cognizant Technology Solutions",
+      "location": "Chennai, India",
+      "url": "",
+      "logo": "",
+      "roles": [
+        {
+          "title": "Software Engineer",
+          "start": "2021-09",
+          "end": "2023-08",
+          "highlights": [
+            "Parallelized E2E test execution across Java versions and Kubernetes environments, cutting pipeline runtime from ~3 hours to ~1.5 hours; automated demo environment deployment and cross-repo mirroring pipelines.",
+            "Kept production deployments on schedule across multiple release cycles by owning end-to-end release coordination as Release Captain — monitoring CI/CD pipelines and resolving build failures across developers and PMs.",
+            "Prevented recurrence of a client-facing Angular 11→12 regression by root-causing it to a Bootstrap 5 specificity conflict through systematic computed-style comparison, then documenting the breaking-change pattern.",
+            "Maintained security posture across multiple repos by resolving Dependabot-flagged vulnerabilities through targeted, regression-free dependency upgrades."
+          ],
+          "tech": ["Java", "Kubernetes", "Concourse CI/CD", "Angular", "Bootstrap"]
+        },
+        {
+          "title": "Programmer Analyst",
+          "start": "2020-09",
+          "end": "2021-09",
+          "highlights": [
+            "Delivered full-stack features on an enterprise cloud-readiness platform — antipattern rule detection, remediation actions, PDF export and a properties-file injection engine with merge/overwrite logic — within a Java/Spring Boot microservices architecture using RabbitMQ and Activiti BPMN.",
+            "Built modules in the product registration portal including pricing tiers, product offerings and licensing pages, and a request tracking dashboard with status and download management.",
+            "Eliminated a recurring out-of-memory crash pattern across enterprise installations by redesigning static JVM heap allocation into an adaptive retry system with mid-session OOM recovery.",
+            "Shipped a scoped Log4Shell (log4j) antipattern detection rule within the same week the CVE went public, letting clients self-verify remediation ahead of the standard release cadence.",
+            "Maintained 90%+ test coverage via TDD (JUnit, Mockito) and extended the Protractor/Karma E2E suite."
+          ],
+          "tech": ["Java", "Spring Boot", "RabbitMQ", "Activiti BPMN", "Angular", "JUnit", "Mockito"]
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "id": "neu",
+      "institution": "Northeastern University",
+      "location": "Boston, MA",
+      "degree": "Master of Science",
+      "field": "Information Systems",
+      "grade": "GPA 3.79 / 4.0",
+      "start": "2023-09",
+      "end": "2025-05",
+      "highlights": []
+    },
+    {
+      "id": "jntua",
+      "institution": "Jawaharlal Nehru Technological University, Anantapur",
+      "location": "India",
+      "degree": "Bachelor of Technology",
+      "field": "Computer Science",
+      "grade": "GPA 3.4 / 4.0",
+      "start": "2016-08",
+      "end": "2020-09",
+      "highlights": []
+    }
+  ],
+  "skills": {
+    "iconUrlTemplate": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/{icon}.svg",
+    "categories": [
+      {
+        "id": "languages",
+        "name": "Languages",
+        "items": [
+          { "name": "Java", "icon": "java/java-original" },
+          { "name": "Python", "icon": "python/python-original" },
+          { "name": "TypeScript", "icon": "typescript/typescript-original" },
+          { "name": "JavaScript", "icon": "javascript/javascript-original" }
+        ]
+      },
+      {
+        "id": "web",
+        "name": "Web Technologies",
+        "items": [
+          { "name": "Angular", "icon": "angular/angular-original" },
+          { "name": "React", "icon": "react/react-original" },
+          { "name": "Node.js", "icon": "nodejs/nodejs-original" },
+          { "name": "Express.js", "icon": "express/express-original", "invertOnDark": true },
+          { "name": "NestJS", "icon": "nestjs/nestjs-original" },
+          { "name": "REST APIs", "icon": "https://cdn.simpleicons.org/openapiinitiative" },
+          { "name": "HTML", "icon": "html5/html5-original" },
+          { "name": "CSS", "icon": "css3/css3-original" }
+        ]
+      },
+      {
+        "id": "databases",
+        "name": "Databases",
+        "items": [
+          { "name": "PostgreSQL", "icon": "postgresql/postgresql-original" },
+          { "name": "MySQL", "icon": "mysql/mysql-original" },
+          { "name": "MongoDB", "icon": "mongodb/mongodb-original" },
+          { "name": "SQL Server", "icon": "microsoftsqlserver/microsoftsqlserver-original" },
+          { "name": "Elasticsearch", "icon": "elasticsearch/elasticsearch-original" }
+        ]
+      },
+      {
+        "id": "cloud",
+        "name": "Cloud & DevOps",
+        "items": [
+          { "name": "AWS", "icon": "amazonwebservices/amazonwebservices-original", "invertOnDark": true },
+          { "name": "AWS SQS", "icon": "" },
+          { "name": "AWS Lambda", "icon": "" },
+          { "name": "AWS S3", "icon": "" },
+          { "name": "AWS Cognito", "icon": "" },
+          { "name": "Docker", "icon": "docker/docker-original" },
+          { "name": "Kubernetes", "icon": "kubernetes/kubernetes-original" },
+          { "name": "GitHub Actions", "icon": "githubactions/githubactions-original" },
+          { "name": "Concourse CI/CD", "icon": "https://cdn.simpleicons.org/concourse" }
+        ]
+      },
+      {
+        "id": "frameworks",
+        "name": "Frameworks & Tools",
+        "items": [
+          { "name": "Spring Boot", "icon": "spring/spring-original" },
+          { "name": "Spring MVC", "icon": "spring/spring-original" },
+          { "name": "Hibernate", "icon": "hibernate/hibernate-original" },
+          { "name": "RabbitMQ", "icon": "rabbitmq/rabbitmq-original" },
+          { "name": "Kafka", "icon": "apachekafka/apachekafka-original", "invertOnDark": true },
+          { "name": "Activiti BPMN", "icon": "" },
+          { "name": "GraphQL", "icon": "graphql/graphql-plain" },
+          { "name": "Redis", "icon": "redis/redis-original" },
+          { "name": "Maven", "icon": "maven/maven-original" },
+          { "name": "Git", "icon": "git/git-original" },
+          { "name": "JIRA", "icon": "jira/jira-original" }
+        ]
+      },
+      {
+        "id": "testing",
+        "name": "Testing",
+        "items": [
+          { "name": "JUnit", "icon": "junit/junit-original" },
+          { "name": "Mockito", "icon": "" },
+          { "name": "Cypress", "icon": "cypressio/cypressio-original", "invertOnDark": true },
+          { "name": "Playwright", "icon": "playwright/playwright-original" },
+          { "name": "TDD", "icon": "" }
+        ]
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": "rag-assistant",
+      "title": "RAG-Based AI Knowledge Assistant",
+      "date": "2026-04",
+      "category": "AI",
+      "featured": true,
+      "summary": "Retrieval-augmented generation over custom knowledge bases with semantic vector search.",
+      "description": [
+        "Built a retrieval-augmented generation application with a Spring Boot backend and a React frontend.",
+        "Uses pgvector for semantic vector search and LangChain4j to orchestrate retrieval and prompting.",
+        "Integrates the OpenAI API to deliver context-aware responses grounded in the uploaded knowledge base."
+      ],
+      "tech": ["Spring Boot", "LangChain4j", "pgvector", "OpenAI API", "React"],
+      "links": []
+    },
+    {
+      "id": "plan-management",
+      "title": "Big Data Plan Management System",
+      "date": "2025-04",
+      "category": "Distributed Systems",
+      "featured": true,
+      "summary": "Distributed data platform with GraphQL APIs, caching, queues and real-time search.",
+      "description": [
+        "Built a distributed data platform exposing GraphQL APIs backed by Redis caching.",
+        "RabbitMQ queues decouple writes from Elasticsearch indexing to deliver real-time search.",
+        "Containerized every service with Docker Compose for repeatable, one-command deployments."
+      ],
+      "tech": ["Spring Boot", "GraphQL", "Redis", "RabbitMQ", "Elasticsearch", "Docker"],
+      "links": []
+    },
+    {
+      "id": "event-sphere",
+      "title": "Event Sphere",
+      "date": "2024-12",
+      "category": "Full Stack",
+      "featured": false,
+      "summary": "Full-stack event reservation system with real-time seat availability.",
+      "description": [
+        "Built a full-stack event reservation system with a Spring Boot backend and React frontend.",
+        "JWT-based role-based access control with Spring Security; Hibernate ORM for persistence.",
+        "Real-time seat availability updates so users never book a seat that's already gone."
+      ],
+      "tech": ["Java", "Spring Boot", "Spring Security", "Hibernate", "React"],
+      "links": []
+    },
+    {
+      "id": "crisis-connect",
+      "title": "Crisis Connect",
+      "date": "2024-04",
+      "category": "Full Stack",
+      "featured": false,
+      "summary": "MERN emergency response platform with geolocation-based incident reporting.",
+      "description": [
+        "Developed a MERN stack emergency response platform with geolocation-based incident reporting.",
+        "JWT-secured role-based access control and real-time state management with Redux.",
+        "Integrated Google Maps and an OpenAI-powered chatbot to guide users during incidents."
+      ],
+      "tech": ["React", "Node.js", "Express", "MongoDB", "Redux", "REST APIs"],
+      "links": []
+    }
+  ],
+  "architecture": {
+    "intro": "Nothing on this page is hard-coded. Every word, date, skill and project comes from a single JSON file that is schema-validated in CI, served by a Django REST API with ETag caching and hot reload, and rendered by this React app.",
+    "flow": [
+      { "icon": "file", "title": "portfolio.json", "text": "Single source of truth, validated against a JSON Schema in CI." },
+      { "icon": "server", "title": "Django REST API", "text": "Validates on load, hot-reloads on change, serves with ETags & rate-limited contact." },
+      { "icon": "layout", "title": "React + Vite", "text": "Fetches the data from the API and falls back to a static copy if it's down." },
+      { "icon": "rocket", "title": "GitHub Actions", "text": "Validate → test → build → Docker image on every push." }
+    ],
+    "endpoints": [
+      { "method": "GET", "path": "/api/portfolio/profile", "description": "One section of the portfolio document" },
+      { "method": "GET", "path": "/api/stats", "description": "Live server stats: uptime, requests served, data version" },
+      { "method": "GET", "path": "/api/health", "description": "Liveness probe used by Docker & the deploy pipeline" },
+      { "method": "GET", "path": "/api/portfolio/skills", "description": "Skills grouped by category" }
+    ]
+  },
+  "contact": {
+    "text": "Whether it's a full-time role, a contract, or just a chat about distributed systems and front-end craft — drop a message and I'll get back to you.",
+    "formEnabled": true,
+    "successMessage": "Thanks! Your message is on its way — I'll reply soon.",
+    "subjects": ["Job opportunity", "Freelance / contract", "Collaboration", "Just saying hi"]
+  },
+  "footer": {
+    "text": "Designed & built by Venkata Chaitanya Mandati",
+    "showBuiltWith": true
+  }
+}

@@ -1,0 +1,64 @@
+server:
+  port: ${PORT:8080}
+  # Trust X-Forwarded-* only through Spring's filter so client IPs used for
+  # rate limiting come from the proxy chain, not from a spoofable raw header.
+  forward-headers-strategy: framework
+  compression:
+    enabled: true
+    mime-types: application/json,text/html,text/css,application/javascript,image/svg+xml
+    min-response-size: 1024
+
+spring:
+  application:
+    name: portfolio-api
+  jackson:
+    default-property-inclusion: non_null
+  mvc:
+    problemdetails:
+      enabled: true
+  # SMTP is optional. Set SPRING_MAIL_HOST, SPRING_MAIL_PORT, SPRING_MAIL_USERNAME,
+  # SPRING_MAIL_PASSWORD (env vars bind automatically) and PORTFOLIO_MAIL_ENABLED=true
+  # to have contact messages emailed to profile.email from portfolio.json.
+  mail:
+    properties:
+      mail.smtp.auth: true
+      mail.smtp.starttls.enable: true
+
+portfolio:
+  # Directory containing portfolio.json, portfolio.schema.json and the resume.
+  data-dir: ${PORTFOLIO_DATA_DIR:../data}
+  data-file: portfolio.json
+  schema-file: portfolio.schema.json
+  # How often the data file is checked for changes (hot reload, no restart needed).
+  reload-interval: ${PORTFOLIO_RELOAD_INTERVAL:PT3S}
+  cors-origins: ${PORTFOLIO_CORS_ORIGINS:http://localhost:5173,http://localhost:4173}
+  contact:
+    store-file: ${PORTFOLIO_MESSAGES_FILE:./var/messages.jsonl}
+    mail-enabled: ${PORTFOLIO_MAIL_ENABLED:false}
+    mail-from: ${PORTFOLIO_MAIL_FROM:}
+    rate-limit:
+      capacity: ${PORTFOLIO_CONTACT_BURST:3}
+      refill-period: ${PORTFOLIO_CONTACT_REFILL:PT10M}
+
+management:
+  endpoints:
+    web:
+      base-path: /api
+      discovery:
+        enabled: false
+      exposure:
+        include: health
+  endpoint:
+    health:
+      show-details: never
+
+springdoc:
+  api-docs:
+    path: /api/docs
+  swagger-ui:
+    path: /api/swagger-ui
+  paths-to-match: /api/**
+
+logging:
+  level:
+    dev.portfolio: INFO

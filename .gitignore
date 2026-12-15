@@ -1,0 +1,22 @@
+node_modules/
+dist/
+target/
+var/
+*.log
+.env
+.env.local
+.idea/
+.vscode/
+*.iml
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+db.sqlite3
+staticfiles/
+
+# Source resume document (the published copy is data/resume.pdf)
+*.docx
+
+# Local-only notes
+docs/

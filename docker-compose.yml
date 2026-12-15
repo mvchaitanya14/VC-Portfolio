@@ -1,0 +1,24 @@
+services:
+  portfolio:
+    build: .
+    image: portfolio:local
+    ports:
+      - "8000:8000"
+    environment:
+      DJANGO_SECRET_KEY: ${DJANGO_SECRET_KEY:-local-docker-secret-change-me}
+      DJANGO_SSL_REDIRECT: "false"
+      # Optional SMTP so contact messages are emailed to profile.email from portfolio.json
+      PORTFOLIO_MAIL_ENABLED: ${PORTFOLIO_MAIL_ENABLED:-false}
+      EMAIL_HOST: ${EMAIL_HOST:-}
+      EMAIL_PORT: ${EMAIL_PORT:-587}
+      EMAIL_HOST_USER: ${EMAIL_HOST_USER:-}
+      EMAIL_HOST_PASSWORD: ${EMAIL_HOST_PASSWORD:-}
+      DATABASE_URL: sqlite:////app/var/db.sqlite3
+    volumes:
+      # Edit ./data/portfolio.json on the host -> the API hot-reloads it within seconds, no rebuild.
+      - ./data:/app/data:ro
+      - portfolio-db:/app/var
+    restart: unless-stopped
+
+volumes:
+  portfolio-db:

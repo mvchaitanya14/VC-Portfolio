@@ -1,0 +1,23 @@
+# Render Blueprint: one Docker web service + a Postgres database for contact messages.
+# In Render: New > Blueprint > pick this repo. Every push to main redeploys.
+services:
+  - type: web
+    name: portfolio
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: DJANGO_SECRET_KEY
+        generateValue: true
+      - key: DATABASE_URL
+        fromDatabase:
+          name: portfolio-db
+          property: connectionString
+      # Optional: email contact messages to profile.email
+      - key: PORTFOLIO_MAIL_ENABLED
+        value: "false"
+
+databases:
+  - name: portfolio-db
+    plan: free

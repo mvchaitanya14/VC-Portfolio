@@ -1,0 +1,12 @@
+**/node_modules
+**/dist
+**/target
+**/.venv
+**/__pycache__
+**/db.sqlite3
+**/staticfiles
+**/*.log
+backend-springboot
+.git
+.github
+*.docx

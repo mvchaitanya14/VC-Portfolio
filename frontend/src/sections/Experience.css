@@ -1,0 +1,65 @@
+.journey__summary { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; margin-top: .9rem; font-size: .9rem; color: var(--text-muted); }
+.journey__summary strong { color: var(--text); }
+
+.segmented { display: inline-flex; gap: .25rem; padding: .25rem; border-radius: 8px; border: 1px solid var(--border); background: var(--surface); margin-bottom: 1.5rem; }
+.segmented__btn { border: 0; background: none; padding: .4rem .9rem; border-radius: 6px; color: var(--text-muted); font-size: .88rem; cursor: pointer; }
+.segmented__btn:hover { color: var(--text); }
+.segmented__btn.is-active { background: var(--surface-2); color: var(--text); font-weight: 500; }
+
+.journey { display: grid; grid-template-columns: minmax(260px, 330px) 1fr; gap: 1.5rem; align-items: start; }
+.journey > * { min-width: 0; }
+
+.journey__rail { position: relative; display: flex; flex-direction: column; gap: .25rem; }
+.journey__spine { position: absolute; top: 24px; bottom: 24px; left: 25px; width: 2px; background: var(--border); }
+
+.rail-stop {
+  position: relative; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: .75rem;
+  padding: .6rem .7rem .6rem .5rem; border: 1px solid transparent; border-radius: 8px; background: none;
+  text-align: left; color: var(--text-muted); cursor: pointer;
+}
+.rail-stop:hover { background: var(--surface); }
+.rail-stop.is-active { background: var(--surface); border-color: var(--border); color: var(--text); }
+.rail-stop__node {
+  position: relative; display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%;
+  color: var(--text-dim); background: var(--bg); border: 1px solid var(--border);
+}
+.rail-stop.is-active .rail-stop__node { color: #fff; background: var(--accent); border-color: var(--accent); }
+.rail-stop__text { display: grid; min-width: 0; }
+.rail-stop__title { font-weight: 600; font-size: .93rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rail-stop__sub { font-size: .8rem; color: var(--text-dim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rail-stop__years { font-size: .75rem; color: var(--text-dim); white-space: nowrap; }
+
+.journey__panel { padding: 1.5rem; }
+.journey__detail { animation: fade-in .2s ease-out; }
+@keyframes fade-in { from { opacity: 0; } }
+.journey__nav { display: flex; align-items: center; justify-content: flex-end; gap: .5rem; margin-top: 1.25rem; padding-top: 1rem; border-top: 1px solid var(--border); }
+.journey__count { font-size: .8rem; color: var(--text-dim); min-width: 3.5em; text-align: center; }
+
+.stop__head { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; margin-bottom: 1rem; }
+.stop__org { margin: 0; font-size: 1.3rem; }
+.stop__org a { color: inherit; }
+.stop__loc { display: flex; align-items: center; gap: .3rem; flex-wrap: wrap; margin: .25rem 0 0; color: var(--text-dim); font-size: .85rem; }
+.stop__tenure { flex-shrink: 0; font-size: .78rem; padding: .2rem .55rem; border-radius: 6px; background: var(--surface-2); color: var(--text-muted); }
+.stop__degree { margin: 0 0 .5rem; font-weight: 600; }
+.stop__degree span { color: var(--text-muted); font-weight: 400; }
+
+.roles--multi { padding-left: 1rem; border-left: 2px solid var(--border); }
+.role + .role { margin-top: 1.4rem; }
+.role__head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .2rem 1rem; margin-bottom: .5rem; }
+.role__head h4 { margin: 0; font-size: 1rem; color: var(--text); }
+.role__head span { font-size: .8rem; color: var(--text-dim); }
+
+.stop__highlights { margin: 0; padding-left: 1.1rem; display: grid; gap: .45rem; }
+.stop__highlights li { color: var(--text-muted); font-size: .93rem; }
+.stop__highlights li::marker { color: var(--text-dim); }
+.stop__more { border: 0; background: none; padding: .4rem 0 0; color: var(--accent-text); font-size: .85rem; cursor: pointer; }
+.stop__more:hover { text-decoration: underline; }
+
+@media (max-width: 860px) {
+  .journey { grid-template-columns: 1fr; gap: 1rem; }
+  .journey__rail { flex-direction: row; overflow-x: auto; padding-bottom: .25rem; }
+  .journey__spine { display: none; }
+  .rail-stop { flex: 0 0 auto; max-width: 240px; grid-template-columns: auto 1fr; border-color: var(--border); }
+  .rail-stop__years { display: none; }
+  .journey__panel { padding: 1.15rem; }
+}
