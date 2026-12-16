@@ -2,7 +2,7 @@
 # In Render: New > Blueprint > pick this repo. Every push to main redeploys.
 services:
   - type: web
-    name: vc-portfolio
+    name: chaitanya-mandati
     runtime: docker
     plan: free
     healthCheckPath: /api/health
